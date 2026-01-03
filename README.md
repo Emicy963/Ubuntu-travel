@@ -2,6 +2,14 @@
 
 Modern, high-performance landing page for Ubuntu Travels agency in Luanda, Angola. Built with HTML5, TailwindCSS, and Vanilla JavaScript.
 
+[Ubuntu Travels](https://ubuntutravel.vercel.app/)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Last Commit](https://img.shields.io/github/last-commit/Speddtest517/Ubuntu-travel) ![Repo Size](https://img.shields.io/github/repo-size/Speddtest517/Ubuntu-travel)
+
+[![Hero Section](assets/images/screenshot/hero-section.png)](https://ubuntutravel.vercel.app/#home)
+[![Services Section](assets/images/screenshot/services-section.png)](https://ubuntutravel.vercel.app/#servicos)
+[![Contact Section](assets/images/screenshot/call-to-action-section.png)](https://ubuntutravel.vercel.app/#reservas)
+
 ## 🚀 Tecnologias
 
 - **HTML5 Semantic**: Estrutura acessível e SEO friendly via meta tags.
@@ -39,7 +47,7 @@ Modern, high-performance landing page for Ubuntu Travels agency in Luanda, Angol
    - Menu mobile fluido.
    - Slider de depoimentos com touch swipe.
    - Validação de formulário em tempo real.
-5. **Conversão**: 
+5. **Conversão**:
    - Botão WhatsApp pulsante.
    - Sticky Header.
    - Scroll to Top.
@@ -53,10 +61,13 @@ Modern, high-performance landing page for Ubuntu Travels agency in Luanda, Angol
 ## 📦 Deploy
 
 Este projeto está pronto para deploy em:
+
 - **Vercel / Netlify**: Basta conectar o repositório git.
 - **GitHub Pages**: Habilite nas configurações do repositório.
 
 ---
 
-**Desenvolvido com ⚡ por Li Wei**
-"Tian xia wu gong, wei kuai bu po"
+## Autores
+
+- José Macova - [GitHub](https://github.com/Speddtest517/)
+- Anderson Cafurica - [Emicy963](https://github.com/Emicy963/)
